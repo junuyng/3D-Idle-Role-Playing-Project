@@ -12,12 +12,14 @@ public class PlayerAnimationData
     [SerializeField] private string jumpParameterName = "Jump";
     [SerializeField] private string fallParameterName = "Fall";
 
+    
     [SerializeField] private string attackParameterName = "@Attack";
     [SerializeField] private string comboAttackParameterName = "ComboAttack";
 
     [SerializeField] private string skillParameterName = "@Skill";
     [SerializeField] private string castParameterName = "cast";
- 
+    
+    
     
     public int GroundParameterHash { get; private set; }
     public int IdleParameterHash { get; private set; }
@@ -30,7 +32,8 @@ public class PlayerAnimationData
     public int ComboAttackParameterHash { get; private set; }
     public int SkillAttackParameterHash { get; private set; }
     public int CastParameterHash { get; private set; }
-
+    
+    
     
     public void Initialize()
     {
